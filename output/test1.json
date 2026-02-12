@@ -1,0 +1,22 @@
+[
+    {
+        "timestamp": "2026-02-12 10:00:01",
+        "level": "INFO",
+        "message": "Server started"
+    },
+    {
+        "timestamp": "2026-02-12 10:05:32",
+        "level": "WARN",
+        "message": "High memory usage detected"
+    },
+    {
+        "timestamp": "2026-02-12 10:10:15",
+        "level": "ERROR",
+        "message": "Database connection failed"
+    },
+    {
+        "timestamp": "2026-02-12 10:15:40",
+        "level": "INFO",
+        "message": "New user registered"
+    }
+]

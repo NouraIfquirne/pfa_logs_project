@@ -1,0 +1,22 @@
+[
+    {
+        "level": "INFO",
+        "timestamp": "2026-02-12 12:00:01",
+        "message": "Server restarted"
+    },
+    {
+        "level": "WARN",
+        "timestamp": "2026-02-12 12:05:32",
+        "message": "High memory usage detected"
+    },
+    {
+        "level": "ERROR",
+        "timestamp": "2026-02-12 12:10:15",
+        "message": "Database connection timeout"
+    },
+    {
+        "level": "INFO",
+        "timestamp": "2026-02-12 12:15:40",
+        "message": "User logged in"
+    }
+]

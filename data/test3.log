@@ -1,0 +1,4 @@
+INFO [2026-02-12 12:00:01] Server restarted
+WARN [2026-02-12 12:05:32] High memory usage detected
+ERROR [2026-02-12 12:10:15] Database connection timeout
+INFO [2026-02-12 12:15:40] User logged in

@@ -1,0 +1,22 @@
+[
+    {
+        "timestamp": "2026-02-12 11:00:01",
+        "level": "INFO",
+        "message": "Service initialized"
+    },
+    {
+        "timestamp": "2026-02-12 11:05:00",
+        "level": "WARN",
+        "message": "CPU usage high"
+    },
+    {
+        "timestamp": "2026-02-12 11:10:20",
+        "level": "ERROR",
+        "message": "Disk full"
+    },
+    {
+        "timestamp": "2026-02-12 11:15:30",
+        "level": "INFO",
+        "message": "Backup completed"
+    }
+]
